@@ -28,6 +28,6 @@
 # list3 service
 * 역할: 선별 이슈 게시판
 ##  기능
-* IssueList2Modify : 이슈 수정
-* IssueList2GetOne : 이슈 조회
-* IssueList2GetList : 이슈 리스트 조회
+* SortIssueModify : 선별된 이슈 수정
+* SortIssueGetOne : 선별된 이슈 조회
+* SortIssueGetList : 선별된 이슈 리스트 조회
